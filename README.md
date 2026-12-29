@@ -145,3 +145,9 @@ image runs the Next standalone server traced from the workspace root. The CI
 pipeline is currently disabled and kept as
 `.github/workflows/deploy.yml.disabled`; rename it back to `.yml` when the
 deploy workflow is ready.
+
+## License
+
+Copyright (c) 2026 karume-labs.
+
+This project is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0). See the [LICENSE](LICENSE) file for the full terms, including the restriction on AI training.
